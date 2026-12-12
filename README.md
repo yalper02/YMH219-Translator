@@ -11,7 +11,7 @@ Nesne Tabanlı Programlama (YMH 219) dersi kapsamında geliştirilen bu Windows 
 ## Kurulum ve Çalıştırma Adımları
 Depoyu bilgisayarına klonla veya ZIP olarak indir:
    ```bash
-   git clone [https://github.com/](https://github.com/)<kullanici-adi>/YMH219-Translator.git
+   git clone https://github.com/yalper02/YMH219-Translator.git
    ```
 
 1. Çözüm (.sln) veya proje (.csproj) dosyasını Visual Studio ile aç.
